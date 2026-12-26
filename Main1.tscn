@@ -1,0 +1,22 @@
+[gd_scene format=3 uid="uid://d2e6nmb571d6i"]
+
+[ext_resource type="Script" uid="uid://h1ucq7ff5o2m" path="res://main.cs" id="1_lbyv2"]
+
+[node name="Main1" type="Control" unique_id=1381226155]
+layout_mode = 3
+anchors_preset = 0
+script = ExtResource("1_lbyv2")
+
+[node name="Caixa" type="VBoxContainer" parent="." unique_id=1766704291]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="Titulo" type="Label" parent="Caixa" unique_id=2099746116]
+layout_mode = 2
+
+[node name="Campo" type="LineEdit" parent="Caixa" unique_id=1391178794]
+layout_mode = 2
+
+[node name="Pontos" type="Label" parent="Caixa" unique_id=1387766740]
+layout_mode = 2
