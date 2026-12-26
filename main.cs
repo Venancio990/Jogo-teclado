@@ -18,6 +18,18 @@ public partial class main : Control
 	private void AoDigitar(string texto)
 	{
 		string palavra = texto.Trim().ToUpper();
-		_pontos.Text = $"{palavra}: {Pontuacao.Pontuar(palavra)} pontos";
+		int pontos = Pontuacao.Pontuar(palavra);
+		if (palavra == "")
+		{
+			_pontos.Text = "0 pontos";
+			return;
+		}
+
+		if (pontos <= 1)
+		{
+			_pontos.Text = $"{palavra} - {pontos} ponto";
+		}else{
+		_pontos.Text = $"{palavra} - {pontos} pontos";
+		}
 	}
 }
